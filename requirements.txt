@@ -1,0 +1,11 @@
+rdkit
+pandas
+numpy
+scikit-learn
+catboost
+tensorflow
+scipy
+matplotlib
+seaborn
+shap
+openpyxl
